@@ -153,5 +153,12 @@
           class="month"
         >Dec</text>
         
+        <text
+          x="585.2"
+          y="282"
+          text-anchor="middle"
+          class="month"
+        >Jan</text>
+        
 
 </svg>
